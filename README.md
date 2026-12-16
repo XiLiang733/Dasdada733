@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I’m XiLiang 梁熙 👋</h1>
+  <h1>Hi, I’m Xi Liang 梁熙 👋</h1>
   <p><strong>Master’s student in Robotics Engineering at Hainan University</strong><br>Computer Vision · Underwater Object Detection</p>
   <p><a href="https://dasdada733.github.io/"><strong>Academic homepage</strong></a> &nbsp;·&nbsp; <a href="https://dasdada733.github.io/?lang=zh">中文主页</a> &nbsp;·&nbsp; <a href="mailto:xiliang@hainanu.edu.cn">Email</a></p>
 </div>
